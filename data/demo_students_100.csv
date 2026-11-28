@@ -1,0 +1,101 @@
+student_id,name,semester,department,course_code,course_name,classes_attended,classes_total,internal_marks,assignment_marks,midterm_marks,pending_assignments
+DEMO-CS-001,Aarav Sharma 001,1,CSE,CS101,CSE Core Studies,38,40,36.4,9.1,45.5,0
+DEMO-CS-002,Aditi Rao 002,2,CSE,CS201,CSE Core Studies,32,40,18.8,4.7,23.5,3
+DEMO-CS-003,Aditya Chopra 003,3,CSE,CS301,CSE Core Studies,28,40,26.4,6.6,33.0,0
+DEMO-CS-004,Ananya Iyer 004,4,CSE,CS401,CSE Core Studies,18,40,33.6,8.4,42.0,0
+DEMO-CS-005,Arnav Menon 005,5,CSE,CS501,CSE Core Studies,34,40,15.6,3.9,19.5,3
+DEMO-CS-006,Diya Desai 006,6,CSE,CS601,CSE Core Studies,29,40,23.6,5.9,29.5,1
+DEMO-CS-007,Ishaan Reddy 007,7,CSE,CS701,CSE Core Studies,22,40,31.2,7.8,39.0,0
+DEMO-CS-008,Kavya Singh 008,8,CSE,CS801,CSE Core Studies,36,40,11.2,2.8,14.0,3
+DEMO-CS-009,Krishna Shetty 009,1,CSE,CS101,CSE Core Studies,31,40,21.2,5.3,26.5,1
+DEMO-CS-010,Meera Patel 010,2,CSE,CS201,CSE Core Studies,25,40,28.8,7.2,36.0,0
+DEMO-AM-011,Neha Joshi 011,3,CSE-AI&ML,AM301,CSE-AI&ML Core Studies,36,40,33.6,8.4,42.0,0
+DEMO-AM-012,Riya Mishra 012,4,CSE-AI&ML,AM401,CSE-AI&ML Core Studies,31,40,15.6,3.9,19.5,4
+DEMO-AM-013,Rohan Das 013,5,CSE-AI&ML,AM501,CSE-AI&ML Core Studies,25,40,23.6,5.9,29.5,1
+DEMO-AM-014,Saanvi Pillai 014,6,CSE-AI&ML,AM601,CSE-AI&ML Core Studies,38,40,31.2,7.8,39.0,0
+DEMO-AM-015,Shaurya Gowda 015,7,CSE-AI&ML,AM701,CSE-AI&ML Core Studies,32,40,11.2,2.8,14.0,4
+DEMO-AM-016,Tara Kulkarni 016,8,CSE-AI&ML,AM801,CSE-AI&ML Core Studies,28,40,21.2,5.3,26.5,1
+DEMO-AM-017,Vihaan Bose 017,1,CSE-AI&ML,AM101,CSE-AI&ML Core Studies,18,40,28.8,7.2,36.0,0
+DEMO-AM-018,Yash Sharma 018,2,CSE-AI&ML,AM201,CSE-AI&ML Core Studies,34,40,36.4,9.1,45.5,0
+DEMO-AM-019,Zoya Rao 019,3,CSE-AI&ML,AM301,CSE-AI&ML Core Studies,29,40,18.8,4.7,23.5,2
+DEMO-AM-020,Kabir Chopra 020,4,CSE-AI&ML,AM401,CSE-AI&ML Core Studies,22,40,26.4,6.6,33.0,0
+DEMO-DS-021,Aarav Reddy 021,5,CSE-DS,DS501,CSE-DS Core Studies,34,40,31.2,7.8,39.0,0
+DEMO-DS-022,Aditi Singh 022,6,CSE-DS,DS601,CSE-DS Core Studies,29,40,11.2,2.8,14.0,2
+DEMO-DS-023,Aditya Shetty 023,7,CSE-DS,DS701,CSE-DS Core Studies,22,40,21.2,5.3,26.5,1
+DEMO-DS-024,Ananya Patel 024,8,CSE-DS,DS801,CSE-DS Core Studies,36,40,28.8,7.2,36.0,0
+DEMO-DS-025,Arnav Khan 025,1,CSE-DS,DS101,CSE-DS Core Studies,31,40,36.4,9.1,45.5,0
+DEMO-DS-026,Diya Verma 026,2,CSE-DS,DS201,CSE-DS Core Studies,25,40,18.8,4.7,23.5,3
+DEMO-DS-027,Ishaan Nair 027,3,CSE-DS,DS301,CSE-DS Core Studies,38,40,26.4,6.6,33.0,0
+DEMO-DS-028,Kavya Joshi 028,4,CSE-DS,DS401,CSE-DS Core Studies,32,40,33.6,8.4,42.0,0
+DEMO-DS-029,Krishna Mishra 029,5,CSE-DS,DS501,CSE-DS Core Studies,28,40,15.6,3.9,19.5,3
+DEMO-DS-030,Meera Das 030,6,CSE-DS,DS601,CSE-DS Core Studies,18,40,23.6,5.9,29.5,1
+DEMO-IT-031,Neha Bose 031,7,Information Technology,IT701,Information Technology Core Studies,32,40,28.8,7.2,36.0,0
+DEMO-IT-032,Riya Sharma 032,8,Information Technology,IT801,Information Technology Core Studies,28,40,36.4,9.1,45.5,0
+DEMO-IT-033,Rohan Rao 033,1,Information Technology,IT101,Information Technology Core Studies,18,40,18.8,4.7,23.5,4
+DEMO-IT-034,Saanvi Chopra 034,2,Information Technology,IT201,Information Technology Core Studies,34,40,26.4,6.6,33.0,0
+DEMO-IT-035,Shaurya Iyer 035,3,Information Technology,IT301,Information Technology Core Studies,29,40,33.6,8.4,42.0,0
+DEMO-IT-036,Tara Menon 036,4,Information Technology,IT401,Information Technology Core Studies,22,40,15.6,3.9,19.5,4
+DEMO-IT-037,Vihaan Desai 037,5,Information Technology,IT501,Information Technology Core Studies,36,40,23.6,5.9,29.5,1
+DEMO-IT-038,Yash Reddy 038,6,Information Technology,IT601,Information Technology Core Studies,31,40,31.2,7.8,39.0,0
+DEMO-IT-039,Zoya Singh 039,7,Information Technology,IT701,Information Technology Core Studies,25,40,11.2,2.8,14.0,4
+DEMO-IT-040,Kabir Shetty 040,8,Information Technology,IT801,Information Technology Core Studies,38,40,21.2,5.3,26.5,1
+DEMO-EC-041,Aarav Nair 041,1,ECE,EC101,ECE Core Studies,31,40,26.4,6.6,33.0,0
+DEMO-EC-042,Aditi Joshi 042,2,ECE,EC201,ECE Core Studies,25,40,33.6,8.4,42.0,0
+DEMO-EC-043,Aditya Mishra 043,3,ECE,EC301,ECE Core Studies,38,40,15.6,3.9,19.5,2
+DEMO-EC-044,Ananya Das 044,4,ECE,EC401,ECE Core Studies,32,40,23.6,5.9,29.5,1
+DEMO-EC-045,Arnav Pillai 045,5,ECE,EC501,ECE Core Studies,28,40,31.2,7.8,39.0,0
+DEMO-EC-046,Diya Gowda 046,6,ECE,EC601,ECE Core Studies,18,40,11.2,2.8,14.0,2
+DEMO-EC-047,Ishaan Kulkarni 047,7,ECE,EC701,ECE Core Studies,34,40,21.2,5.3,26.5,1
+DEMO-EC-048,Kavya Bose 048,8,ECE,EC801,ECE Core Studies,29,40,28.8,7.2,36.0,0
+DEMO-EC-049,Krishna Sharma 049,1,ECE,EC101,ECE Core Studies,22,40,36.4,9.1,45.5,0
+DEMO-EC-050,Meera Rao 050,2,ECE,EC201,ECE Core Studies,36,40,18.8,4.7,23.5,3
+DEMO-EE-051,Neha Desai 051,3,EEE,EE301,EEE Core Studies,29,40,23.6,5.9,29.5,1
+DEMO-EE-052,Riya Reddy 052,4,EEE,EE401,EEE Core Studies,22,40,31.2,7.8,39.0,0
+DEMO-EE-053,Rohan Singh 053,5,EEE,EE501,EEE Core Studies,36,40,11.2,2.8,14.0,3
+DEMO-EE-054,Saanvi Shetty 054,6,EEE,EE601,EEE Core Studies,31,40,21.2,5.3,26.5,1
+DEMO-EE-055,Shaurya Patel 055,7,EEE,EE701,EEE Core Studies,25,40,28.8,7.2,36.0,0
+DEMO-EE-056,Tara Khan 056,8,EEE,EE801,EEE Core Studies,38,40,36.4,9.1,45.5,0
+DEMO-EE-057,Vihaan Verma 057,1,EEE,EE101,EEE Core Studies,32,40,18.8,4.7,23.5,4
+DEMO-EE-058,Yash Nair 058,2,EEE,EE201,EEE Core Studies,28,40,26.4,6.6,33.0,0
+DEMO-EE-059,Zoya Joshi 059,3,EEE,EE301,EEE Core Studies,18,40,33.6,8.4,42.0,0
+DEMO-EE-060,Kabir Mishra 060,4,EEE,EE401,EEE Core Studies,34,40,15.6,3.9,19.5,4
+DEMO-ME-061,Aarav Kulkarni 061,5,Mechanical Engineering,ME501,Mechanical Engineering Core Studies,28,40,21.2,5.3,26.5,1
+DEMO-ME-062,Aditi Bose 062,6,Mechanical Engineering,ME601,Mechanical Engineering Core Studies,18,40,28.8,7.2,36.0,0
+DEMO-ME-063,Aditya Sharma 063,7,Mechanical Engineering,ME701,Mechanical Engineering Core Studies,34,40,36.4,9.1,45.5,0
+DEMO-ME-064,Ananya Rao 064,8,Mechanical Engineering,ME801,Mechanical Engineering Core Studies,29,40,18.8,4.7,23.5,2
+DEMO-ME-065,Arnav Chopra 065,1,Mechanical Engineering,ME101,Mechanical Engineering Core Studies,22,40,26.4,6.6,33.0,0
+DEMO-ME-066,Diya Iyer 066,2,Mechanical Engineering,ME201,Mechanical Engineering Core Studies,36,40,33.6,8.4,42.0,0
+DEMO-ME-067,Ishaan Menon 067,3,Mechanical Engineering,ME301,Mechanical Engineering Core Studies,31,40,15.6,3.9,19.5,2
+DEMO-ME-068,Kavya Desai 068,4,Mechanical Engineering,ME401,Mechanical Engineering Core Studies,25,40,23.6,5.9,29.5,1
+DEMO-ME-069,Krishna Reddy 069,5,Mechanical Engineering,ME501,Mechanical Engineering Core Studies,38,40,31.2,7.8,39.0,0
+DEMO-ME-070,Meera Singh 070,6,Mechanical Engineering,ME601,Mechanical Engineering Core Studies,32,40,11.2,2.8,14.0,2
+DEMO-CV-071,Neha Verma 071,7,Civil Engineering,CV701,Civil Engineering Core Studies,25,40,18.8,4.7,23.5,3
+DEMO-CV-072,Riya Nair 072,8,Civil Engineering,CV801,Civil Engineering Core Studies,38,40,26.4,6.6,33.0,0
+DEMO-CV-073,Rohan Joshi 073,1,Civil Engineering,CV101,Civil Engineering Core Studies,32,40,33.6,8.4,42.0,0
+DEMO-CV-074,Saanvi Mishra 074,2,Civil Engineering,CV201,Civil Engineering Core Studies,28,40,15.6,3.9,19.5,3
+DEMO-CV-075,Shaurya Das 075,3,Civil Engineering,CV301,Civil Engineering Core Studies,18,40,23.6,5.9,29.5,1
+DEMO-CV-076,Tara Pillai 076,4,Civil Engineering,CV401,Civil Engineering Core Studies,34,40,31.2,7.8,39.0,0
+DEMO-CV-077,Vihaan Gowda 077,5,Civil Engineering,CV501,Civil Engineering Core Studies,29,40,11.2,2.8,14.0,3
+DEMO-CV-078,Yash Kulkarni 078,6,Civil Engineering,CV601,Civil Engineering Core Studies,22,40,21.2,5.3,26.5,1
+DEMO-CV-079,Zoya Bose 079,7,Civil Engineering,CV701,Civil Engineering Core Studies,36,40,28.8,7.2,36.0,0
+DEMO-CV-080,Kabir Sharma 080,8,Civil Engineering,CV801,Civil Engineering Core Studies,31,40,36.4,9.1,45.5,0
+DEMO-CY-081,Aarav Menon 081,1,Cybersecurity,CY101,Cybersecurity Core Studies,22,40,15.6,3.9,19.5,4
+DEMO-CY-082,Aditi Desai 082,2,Cybersecurity,CY201,Cybersecurity Core Studies,36,40,23.6,5.9,29.5,1
+DEMO-CY-083,Aditya Reddy 083,3,Cybersecurity,CY301,Cybersecurity Core Studies,31,40,31.2,7.8,39.0,0
+DEMO-CY-084,Ananya Singh 084,4,Cybersecurity,CY401,Cybersecurity Core Studies,25,40,11.2,2.8,14.0,4
+DEMO-CY-085,Arnav Shetty 085,5,Cybersecurity,CY501,Cybersecurity Core Studies,38,40,21.2,5.3,26.5,1
+DEMO-CY-086,Diya Patel 086,6,Cybersecurity,CY601,Cybersecurity Core Studies,32,40,28.8,7.2,36.0,0
+DEMO-CY-087,Ishaan Khan 087,7,Cybersecurity,CY701,Cybersecurity Core Studies,28,40,36.4,9.1,45.5,0
+DEMO-CY-088,Kavya Verma 088,8,Cybersecurity,CY801,Cybersecurity Core Studies,18,40,18.8,4.7,23.5,2
+DEMO-CY-089,Krishna Nair 089,1,Cybersecurity,CY101,Cybersecurity Core Studies,34,40,26.4,6.6,33.0,0
+DEMO-CY-090,Meera Joshi 090,2,Cybersecurity,CY201,Cybersecurity Core Studies,29,40,33.6,8.4,42.0,0
+DEMO-AD-091,Neha Gowda 091,3,AI & Data Science,AD301,AI & Data Science Core Studies,18,40,11.2,2.8,14.0,2
+DEMO-AD-092,Riya Kulkarni 092,4,AI & Data Science,AD401,AI & Data Science Core Studies,34,40,21.2,5.3,26.5,1
+DEMO-AD-093,Rohan Bose 093,5,AI & Data Science,AD501,AI & Data Science Core Studies,29,40,28.8,7.2,36.0,0
+DEMO-AD-094,Saanvi Sharma 094,6,AI & Data Science,AD601,AI & Data Science Core Studies,22,40,36.4,9.1,45.5,0
+DEMO-AD-095,Shaurya Rao 095,7,AI & Data Science,AD701,AI & Data Science Core Studies,36,40,18.8,4.7,23.5,3
+DEMO-AD-096,Tara Chopra 096,8,AI & Data Science,AD801,AI & Data Science Core Studies,31,40,26.4,6.6,33.0,0
+DEMO-AD-097,Vihaan Iyer 097,1,AI & Data Science,AD101,AI & Data Science Core Studies,25,40,33.6,8.4,42.0,0
+DEMO-AD-098,Yash Menon 098,2,AI & Data Science,AD201,AI & Data Science Core Studies,38,40,15.6,3.9,19.5,3
+DEMO-AD-099,Zoya Desai 099,3,AI & Data Science,AD301,AI & Data Science Core Studies,32,40,23.6,5.9,29.5,1
+DEMO-AD-100,Kabir Reddy 100,4,AI & Data Science,AD401,AI & Data Science Core Studies,28,40,31.2,7.8,39.0,0

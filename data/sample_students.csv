@@ -1,0 +1,10 @@
+student_id,name,semester,department,course_code,course_name,classes_attended,classes_total,internal_marks,assignment_marks,midterm_marks,pending_assignments
+STU-2026-01,Arjun Mehta,5,CSE,CS501,Database Management Systems,29,32,35,9,42,0
+STU-2026-01,Arjun Mehta,5,CSE,CS502,Operating Systems,28,30,34,9,41,0
+STU-2026-01,Arjun Mehta,5,CSE,CS503,Machine Learning,29,30,36,9,43,0
+STU-2026-02,Priya Nair,5,CSE,CS501,Database Management Systems,30,32,37,10,45,0
+STU-2026-02,Priya Nair,5,CSE,CS502,Operating Systems,29,30,36,9,44,0
+STU-2026-02,Priya Nair,5,CSE,CS503,Machine Learning,30,30,38,10,46,0
+STU-2026-03,Rohan Verma,5,CSE,CS501,Database Management Systems,14,32,14,4,15,3
+STU-2026-03,Rohan Verma,5,CSE,CS502,Operating Systems,15,30,16,5,18,2
+STU-2026-03,Rohan Verma,5,CSE,CS503,Machine Learning,17,30,18,5,19,2

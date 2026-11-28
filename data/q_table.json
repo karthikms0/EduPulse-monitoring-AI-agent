@@ -1,0 +1,21 @@
+{
+  "MODERATE": {
+    "issue_attendance_recovery_plan": 1.676,
+    "approve_safe_schedule": 1.932,
+    "generate_study_and_catchup_plan": 4.571
+  },
+  "HIGH": {
+    "escalate_to_faculty_mentor": 1.128,
+    "generate_study_and_catchup_plan": 1.076,
+    "issue_attendance_recovery_plan": 4.656
+  },
+  "LOW": {
+    "escalate_to_faculty_mentor": 1.634,
+    "issue_attendance_recovery_plan": 2.845,
+    "generate_study_and_catchup_plan": 2.342,
+    "approve_safe_schedule": 6.225
+  },
+  "CRITICAL": {
+    "escalate_to_faculty_mentor": 3.741
+  }
+}

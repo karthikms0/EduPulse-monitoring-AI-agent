@@ -1,0 +1,7 @@
+:root { --ep-accent: #465fff; --ep-border: #e3e8f1; }
+.ep-card { border: 1px solid var(--ep-border); border-radius: 14px; padding: 1rem; }
+.risk { border-radius: 20px; font-weight: 700; padding: .2rem .65rem; }
+.LOW { background: #d1fae5; color: #065f46; }
+.MODERATE { background: #fef3c7; color: #92400e; }
+.HIGH { background: #ffedd5; color: #9a3412; }
+.CRITICAL { background: #fee2e2; color: #991b1b; }
